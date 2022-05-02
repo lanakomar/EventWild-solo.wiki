@@ -1,3 +1,3 @@
 
-<img width="1177" alt="Data Schema" src="https://user-images.githubusercontent.com/97191078/166083289-582a898c-6d28-496e-afc8-bf6ff2d5496a.png">
+<img width="1191" alt="Data Schema" src="https://user-images.githubusercontent.com/97191078/166184678-8e6887fb-fcc7-4e25-97aa-b76d316d31a2.png">
 
