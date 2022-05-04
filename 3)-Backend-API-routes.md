@@ -1,7 +1,4 @@
 
-***
-## Backend API endpoints
-
 ## Home Page   `/api`
 - `GET /` - return information about 18 newly created events
 
