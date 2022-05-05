@@ -1,1 +1,1 @@
-Welcome to the EventWild-solo wiki!
+# Welcome to the EventWild wiki!
