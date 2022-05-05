@@ -1,5 +1,5 @@
 
-## Home Page   `/api`
+## Home Page   `/api/events`
 - `GET /` - return information about 18 newly created events
 
 ## Users   `/api/users`
