@@ -4,7 +4,7 @@
   - HomePage
 - `/login`
   - login modal
-= `/signup`
+- `/signup`
   - signup modal
 - `/users/:userId`
   - user page with user's events
