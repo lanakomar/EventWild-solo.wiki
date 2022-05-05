@@ -1,6 +1,6 @@
 ## Frontend Routes
 
-- `/` 
+- `/events` 
   - HomePage
 - `/login`
   - login modal
